@@ -36,7 +36,8 @@
 - 🏗️ **System Design** — scalable architectures and message-driven systems
 
 ## 📌 Projects
-- **[Hospital Management System](https://hmsdemo.starternepal.com/#/)** - Focus on billing of pharmacy and services in NARTC Hospital
+- **[Hospital Management System](https://hmsdemo.starternepal.com/#/)** - Focus on billing of pharmacy and services in NARTC Hospital · *Built with Quasar and Django*
+- **[Basuri Notes](https://basuri.rohilprajapati.com.np/)** — Searchable Nepali & Newari bansuri notes · *Built with Astro (offline-ready PWA)*
 - #### Academic Projects
   - [Wosa:Pasa:](https://github.com/RohilPrajapati/Wosa-Pasa)
   E- commerce web app using php, html,css, js.
